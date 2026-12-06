@@ -1,0 +1,8 @@
+CUBA GROUP — CENTRAL DE REGRAS
+
+O arquivo index.html contém o site completo, responsivo, com menu lateral por categorias e pesquisa.
+
+Para visualizar: abra index.html no navegador.
+Para publicar gratuitamente: envie index.html para a raiz (root) de um repositório GitHub e ative GitHub Pages em Settings > Pages, escolhendo a branch principal e a pasta raiz.
+
+Observação: conteúdo adaptado da documentação pública SantaGroup indicada pelo usuário, com identidade visual Cuba Group. Revise e valide o regulamento com a administração antes de adotá-lo oficialmente. O material de referência contém possíveis divergências entre seções; elas foram mantidas sem harmonização.
